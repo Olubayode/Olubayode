@@ -2,9 +2,11 @@
 
 **PhD student & biomechanics researcher · Instructor of record · Data scientist, analyst & machine learning developer**
 
-I study human movement at the **Center for Health and Human Performance Science** and teach **Statistical Applications in Exercise Science** as instructor of record. My background spans physiology, sports data analytics, and machine learning. I build models and data tools for human performance, healthcare, marketing, and business.
+I’m a PhD student at **Texas State University**, where I research human movement at the **Center for Health and Human Performance Science**. I also serve as instructor of record for **Statistical Applications in Exercise Science**.
 
-I grew up in Nigeria, earned a B.S. in Physiology at the University of Ibadan, and completed an M.S. in Sports Data Analytics at the University of Oklahoma. Statistics drew me into baseball. That curiosity still shapes how I work, from studying a pitcher’s delivery to figuring out what makes a dashboard useful to the person making a decision.
+I grew up in Nigeria, where I rarely encountered baseball. I discovered the game through statistics and became curious about the patterns hidden in a swing or a pitcher’s delivery. After earning my B.S. in Physiology at the University of Ibadan, I moved to the U.S. to pursue an M.S. in Sports Data Analytics at the University of Oklahoma. That path still shapes the questions I ask about how athletes move, perform, and stay healthy.
+
+Today I use biomechanics, sabermetrics, and applied AI to study athletic performance and injury prevention. I also build machine learning models and data tools for digital health, healthcare, marketing, and business.
 
 [Tableau portfolio](https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes) · [LinkedIn](https://www.linkedin.com/in/ebenezer-olubayode-7a1a8a136/) · [Email me](mailto:Olubayodeeben@gmail.com)
 
@@ -75,7 +77,7 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 
 ## Research, teaching & live sports
 
-- **Doctoral research** — Biomechanics at the Center for Health and Human Performance Science, with an interest in human movement, performance assessment, and injury prevention.
+- **Doctoral research** — Biomechanics at Texas State University’s Center for Health and Human Performance Science, with an interest in human movement, performance assessment, and injury prevention.
 - **Teaching** — Instructor of record for Statistical Applications in Exercise Science. At the University of Oklahoma, I previously taught Beginning Weight Training and Individual Fitness to 229 students across four semesters.
 - **Hawk-Eye Innovations** — Operate KinaTrax markerless motion capture in live professional sports and validate tracking data and event metadata for downstream analysis.
 
