@@ -35,7 +35,12 @@ I used unsupervised clustering to explore whether hitters with at least 100 two-
 
 The analysis surfaced three swing profiles: **Contact (19.5%)**, **Balanced (59.2%)**, and **Power (21.3%)**. In related research, I used Bayesian modeling to examine how bat speed and swing length relate to the probability of fouling off a two-strike pitch.
 
-[![Two-strike swing mechanics bubble chart showing Contact (19.5%), Balanced (59.2%), and Power (21.3%) hitter clusters by mean swing length and bat speed](https://raw.githubusercontent.com/Olubayode/SSAC_Research_Paper/main/unsupervised.png)](https://lnkd.in/p/g2NrnDpG)
+<p>
+  <a href="https://raw.githubusercontent.com/Olubayode/SSAC_Research_Paper/main/unsupervised.png"><img src="https://raw.githubusercontent.com/Olubayode/SSAC_Research_Paper/main/unsupervised.png" width="48%" alt="Statcast bubble chart of Contact, Balanced, and Power hitter clusters"></a>
+  <a href="assets/two-strike-validation-curves.jpg"><img src="assets/two-strike-validation-curves.jpg" width="48%" alt="Figure 1. Validation ROC curve with AUC 0.59 and precision–recall curve with average precision 0.50"></a>
+</p>
+
+*Left: two-strike hitter clusters. Right: Figure 1 from the SSAC research paper, showing the validation ROC and precision–recall curves.*
 
 [LinkedIn post](https://lnkd.in/p/g2NrnDpG) · [SSAC research repository](https://github.com/Olubayode/SSAC_Research_Paper) · [CSAS analysis notebook and figures](https://github.com/Olubayode/CSAS-Data-Challenge) · [Conference abstract, session 16](https://statds.org/events/csas2025/sessions.html) · [SABR slides and audio](https://sabr.org/convention/sabr53-presentations)
 
