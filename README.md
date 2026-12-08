@@ -1,6 +1,6 @@
 # Ebenezer Olubayode
 
-**PhD student in biomechanics research · Instructor of record · Applied AI, machine learning & data science**
+**PhD student & biomechanics researcher · Instructor of record · Data scientist, analyst & machine learning developer**
 
 I study human movement at the **Center for Health and Human Performance Science** and teach **Statistical Applications in Exercise Science** as instructor of record. My background spans physiology, sports data analytics, and machine learning. I build models and data tools for human performance, healthcare, marketing, and business.
 
@@ -8,15 +8,24 @@ I grew up in Nigeria, earned a B.S. in Physiology at the University of Ibadan, a
 
 [Tableau portfolio](https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes) · [LinkedIn](https://www.linkedin.com/in/ebenezer-olubayode-7a1a8a136/) · [Email me](mailto:Olubayodeeben@gmail.com)
 
+## Research interests
+
+- **Movement science** — Human movement biomechanics, rehabilitation biomechanics, and neuromuscular movement control.
+- **Measurement** — Motion capture and wearable technology in sports.
+- **Applications** — Injury prevention strategies, data-driven sports science, and sports performance optimization.
+
 ## Project showcase
 
 ### PitchPerfectAI | Real-time pitching biomechanics
 
 I built a computer vision prototype that overlays joint landmarks, angles, angular speed, and pitching phase on video. The research explores how immediate feedback could support coaches and athletes studying pitching mechanics and injury risk.
 
-[![PitchPerfectAI prototype showing a pitcher in the stride phase with joint landmarks, angles, and angular speed](assets/pitchperfectai-dashboard.jpg)](https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf)
+<p>
+  <a href="https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf"><img src="assets/mediapipe-pose-landmarks.jpg" width="48%" alt="MediaPipe diagram identifying 33 pose landmarks"></a>
+  <a href="https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf"><img src="assets/pitchperfectai-dashboard.jpg" width="48%" alt="PitchPerfectAI demo tracking joint angles and angular speed during the stride phase"></a>
+</p>
 
-*Prototype dashboard from my SABR 53 research poster.*
+*Left: MediaPipe pose landmarks. Right: the PitchPerfectAI tracking overlay during a pitching demonstration. Both visuals appear in my SABR 53 research poster.*
 
 [Full research poster (PDF)](https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf) · [SABR poster session](https://sabr.org/convention/sabr53-posters) · [Ohio State symposium abstracts and posters](https://ibrc.osu.edu/2025-manuscripts-posters/)
 
@@ -41,11 +50,10 @@ The analysis surfaced three swing profiles: **Contact (19.5%)**, **Balanced (59.
 I designed Tableau dashboards for a University of Oklahoma study funded by Life Time, covering endurance events such as the Sea Otter Classic, Chicago Half Marathon, and Unbound Gravel. The views let readers explore where attendees came from, spending by event and income, and participant engagement.
 
 <p>
-  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/GeographicalVisualizations"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/GeographicalVisualizations.png?:showVizHome=no" width="48%" alt="Life Time geographic dashboard showing attendee spending by home state and event"></a>
-  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="48%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
+  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="85%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
 </p>
 
-[Geographic spending dashboard](https://public.tableau.com/views/TheEconomicImpactStudyVisualization/GeographicalVisualizations) · [Income, spending, and participant engagement dashboard](https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement)
+[Income, spending, and participant engagement dashboard](https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement)
 
 - **Datavault AI** — Built a FastAPI backend that answers natural-language questions about CSV data and returns insights, tables, and chart specifications. [Backend repository](https://github.com/Olubayode/datavault-ai-backend)
 - **Marketing and customer analytics** — Modeled campaign response and explored engagement patterns in social media data. [Campaign response model](https://github.com/Olubayode/sapa_model) · [Social media engagement study](https://github.com/Olubayode/Social_Media_Engagement_Analysis)
@@ -65,6 +73,7 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 
 ## Media & recognition
 
+- **Billy Bean Award (December 2025)** — Awarded by Major League Baseball’s Office of the Commissioner for leadership and impact in supporting inclusion and excellence in professional baseball and analytics.
 - **Texas Monthly** — Featured me discussing my pitching biomechanics poster and cited my study of bat speed and swing length. [Read the feature](https://www.texasmonthly.com/arts-entertainment/baseball-geek-heaven-sabr-irving/)
 - **SABR 53** — Received the 2025 SABR Convention Poster Presentation Award for *Real-Time Biomechanical Feedback for Injury Prevention in Baseball Pitching*. [Read the award announcement](https://sabr.org/latest/sabr-53-jason-a-schwartz-ebenezer-olubayode-win-2025-convention-presentation-awards/)
 - **CSAS MLB Data Challenge** — Graduate finalist at the 2025 symposium held at Yale University. [Conference listing](https://statds.org/events/csas2025/) · [American Statistical Association announcement](https://community.amstat.org/discussion/re-2025-connecticut-sports-analytics-symposium-data-challenge-4)
@@ -84,8 +93,11 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 - **2021** — Data Science Nigeria AI Bootcamp finalist.
 - **Certification** — Rapsodo Baseball Hitting Analyst.
 
-## Methods & tools
+## Areas of expertise & technical skills
 
-**Modeling** — Bayesian analysis, predictive modeling, unsupervised learning, time-series analysis, and recommender systems  
-**Applied AI** — Computer vision, pose estimation, deep learning, and natural language processing  
-**Development & visualization** — Python, Django, and Tableau
+- **Data science and analytics** — Statistical modeling, Bayesian analysis, causal inference, unsupervised clustering, time-series analysis, forecasting, and business intelligence.
+- **Machine learning development and applied AI** — Predictive modeling, deep learning, computer vision, pose estimation, natural language processing, recommender systems, and model deployment.
+- **Cross-sector applications** — Sports performance, biomechanics, digital health, healthcare analytics, customer behavior, marketing, and business reporting.
+- **Programming and statistical tools** — Python, R, MySQL, SPSS, and MATLAB.
+- **Libraries and frameworks** — scikit-learn, PyTorch, TensorFlow, NLTK, Matplotlib, Plotly, Sweetviz, MediaPipe, Django, FastAPI, and Streamlit.
+- **Applications and platforms** — Anaconda, Tableau, Excel, Adobe applications, AWS, .NET Framework, Windows, and Linux.
