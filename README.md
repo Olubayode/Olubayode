@@ -52,7 +52,8 @@ The analysis surfaced three swing profiles: **Contact (19.5%)**, **Balanced (59.
 I designed Tableau dashboards for a University of Oklahoma study funded by Life Time, covering endurance events such as the Sea Otter Classic, Chicago Half Marathon, and Unbound Gravel. The views let readers explore where attendees came from, spending by event and income, and participant engagement.
 
 <p>
-  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="85%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
+  <a href="assets/life-time-attendee-economic-impact.png"><img src="assets/life-time-attendee-economic-impact.png" width="48%" alt="Life Time dashboard showing $119.8 million in total economic impact from non-local attendees across five events"></a>
+  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="48%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
 </p>
 
 [Income, spending, and participant engagement dashboard](https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement)
