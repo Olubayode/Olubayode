@@ -58,7 +58,7 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 
 <p>
   <a href="assets/life-time-attendee-economic-impact.png"><img src="assets/life-time-attendee-economic-impact.png" width="48%" alt="Life Time dashboard showing $119.8 million in total economic impact from non-local attendees across five events"></a>
-  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="48%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
+  <a href="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement"><img src="https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement.png?:showVizHome=no" width="34.45%" alt="Life Time dashboard showing spending by income and participant engagement by event"></a>
 </p>
 
 [Income, spending, and participant engagement dashboard](https://public.tableau.com/views/TheEconomicImpactStudyVisualization/IncomeandSpendingVisualsIncludingParticipantEngagement)
