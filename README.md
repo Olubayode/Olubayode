@@ -119,6 +119,13 @@ As one of four 2025 SABR Yoseloff Scholars, I attended the SABR Analytics Confer
 
 ## What I’m reading
 
+<p>
+  <a href="assets/books/baseball-sports-medicine.jpg"><img src="assets/books/baseball-sports-medicine.jpg" width="23%" alt="My copy of Baseball Sports Medicine"></a>
+  <a href="assets/books/sport-analytics.jpg"><img src="assets/books/sport-analytics.jpg" width="23%" alt="My copy of Sport Analytics"></a>
+  <a href="assets/books/sport-management.jpg"><img src="assets/books/sport-management.jpg" width="23%" alt="My copy of Principles and Practice of Sport Management"></a>
+  <a href="assets/books/sports-economics.jpg"><img src="assets/books/sports-economics.jpg" width="23%" alt="My copy of A Short Course in Sports Economics"></a>
+</p>
+
 I enjoy reading about how data shapes decisions in sport, from a pitcher’s mechanics to the economics of a major event.
 
 **Just picked up**
