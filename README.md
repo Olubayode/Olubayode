@@ -96,10 +96,8 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 ### Additional honors & professional recognition
 
 - **2025** — SABR Nanar and Anthony Yoseloff Foundation Scholarship. Rod Herriott Award nominee and research honorarium recipient at the Injury Biomechanics Research Conference. Faculty-nominated Society for Collegiate Leadership & Achievement honor.
-- **2024 and 2025** — MLB Diversity Pipeline Scholar and University of Oklahoma Rosemary H. Close Scholarship recipient. Also received two departmental research travel grants at OU.
 - **2024** — Selected for the MIT Sloan Sports Analytics Conference Mentorship Program and SponsorUnited’s SponsorUniversity program.
 - **2021** — Data Science Nigeria AI Bootcamp finalist.
-- **Certification** — Rapsodo Baseball Hitting Analyst.
 
 ## Areas of expertise & technical skills
 
