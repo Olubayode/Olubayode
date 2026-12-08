@@ -35,7 +35,9 @@ I used unsupervised clustering to explore whether hitters with at least 100 two-
 
 The analysis surfaced three swing profiles: **Contact (19.5%)**, **Balanced (59.2%)**, and **Power (21.3%)**. In related research, I used Bayesian modeling to examine how bat speed and swing length relate to the probability of fouling off a two-strike pitch.
 
-[CSAS analysis notebook and figures](https://github.com/Olubayode/CSAS-Data-Challenge) · [Conference abstract, session 16](https://statds.org/events/csas2025/sessions.html) · [SABR slides and audio](https://sabr.org/convention/sabr53-presentations)
+[![Two-strike swing mechanics bubble chart showing Contact (19.5%), Balanced (59.2%), and Power (21.3%) hitter clusters by mean swing length and bat speed](https://raw.githubusercontent.com/Olubayode/SSAC_Research_Paper/main/unsupervised.png)](https://lnkd.in/p/g2NrnDpG)
+
+[LinkedIn post](https://lnkd.in/p/g2NrnDpG) · [SSAC research repository](https://github.com/Olubayode/SSAC_Research_Paper) · [CSAS analysis notebook and figures](https://github.com/Olubayode/CSAS-Data-Challenge) · [Conference abstract, session 16](https://statds.org/events/csas2025/sessions.html) · [SABR slides and audio](https://sabr.org/convention/sabr53-presentations)
 
 ## Sports science & performance analytics
 
