@@ -101,9 +101,12 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 
 ## Areas of expertise & technical skills
 
-- **Data science and analytics** — Statistical modeling, Bayesian analysis, causal inference, unsupervised clustering, time-series analysis, forecasting, and business intelligence.
-- **Machine learning development and applied AI** — Predictive modeling, deep learning, computer vision, pose estimation, natural language processing, recommender systems, and model deployment.
+- **Motion capture and instrumentation** — Hawk-Eye, KinaTraX, Vicon 3D motion capture, Delsys Trigno Avanti EMG/IMU, MotionMonitor, force plates, and inertial measurement units (IMUs).
+- **Biomechanics and human performance** — 3D kinematics and kinetics, gait analysis, anatomical landmark identification, sensor placement, EMG data collection, and ground reaction force analysis.
+- **Data science and analytics** — Statistical modeling, Bayesian analysis, causal inference, unsupervised clustering, time-series analysis, forecasting, and business intelligence. Tools include SPSS, MATLAB, pandas, NumPy, and PyMC.
+- **Machine learning and applied AI** — Predictive modeling, deep learning, computer vision, pose estimation, natural language processing, recommender systems, and model deployment. Libraries include scikit-learn, PyTorch, Keras, TensorFlow, OpenCV, MediaPipe, and NLTK.
+- **Data visualization and reporting** — Tableau, Excel, Matplotlib, Plotly, and Sweetviz.
+- **Programming, development, and workflows** — Python, R, SQL, MySQL, Git, Linux, Databricks, dbt, Django, REST APIs, Requests, FastAPI, and Streamlit.
+- **Applications and platforms** — Anaconda, Adobe applications, AWS, .NET Framework, and Windows.
 - **Cross-sector applications** — Sports performance, biomechanics, digital health, healthcare analytics, customer behavior, marketing, and business reporting.
-- **Programming and statistical tools** — Python, R, MySQL, SPSS, and MATLAB.
-- **Libraries and frameworks** — scikit-learn, PyTorch, TensorFlow, NLTK, Matplotlib, Plotly, Sweetviz, MediaPipe, Django, FastAPI, and Streamlit.
-- **Applications and platforms** — Anaconda, Tableau, Excel, Adobe applications, AWS, .NET Framework, Windows, and Linux.
+- **Professional skills** — Communication, organization, report writing, critical thinking, decision-making, problem-solving, and time management.
