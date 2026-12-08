@@ -1,24 +1,64 @@
-- 👋 Hi, I’m @Olubayode Ebenezer
-- 👀 I’m interested in Bayesian Analysis, Data Science,machine learning and Deep learning with a specialty in Computer vision 
-- 🌱  Building computer vision using different frameworks 
-- 💞️ I’m looking to work remotely, onsite and intern 
-- 📫 How to reach me Olubayodeeben@gmail.com
+# Ebenezer Olubayode
 
-- To see some of my Visualizations on Tabluea click this link: https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes
+**PhD student in biomechanics research · Instructor of record · Applied AI, machine learning & data science**
 
+I study human movement at the **Center for Health and Human Performance Science** and teach **Statistical Applications in Exercise Science** as instructor of record. My background spans physiology, sports data analytics, and machine learning. I build models and data tools for human performance, healthcare, marketing, and business.
 
-I am a graduate of Physiology, a certified data scientist with specialty in ML & Deep learning and business intelligence with
-2+ year of professional experience (through internships and personal projects) artificial intelligence, developing AI/ML/DL 
-models that can be applied in solving business and healthcare problems. And also, writing production python code, 
-analyzing data and taking immense pride in the works I offer which makes me exceptionally outstanding.
-I seek to join your company to create value in the application of Data Science and Artificial Intelligence to solve related 
-problems. I look forward to contributing my share to the Company.
+I grew up in Nigeria, earned a B.S. in Physiology at the University of Ibadan, and completed an M.S. in Sports Data Analytics at the University of Oklahoma. Statistics drew me into baseball. That curiosity still shapes how I work, from studying a pitcher’s delivery to figuring out what makes a dashboard useful to the person making a decision.
 
-🎨EXPERIENCE
-- 2021—Present
-  Machine Learning and Artificial Intelligence Engineer
-  @DATAVAULT, NIGERIA
-  • Curating datasets consisting of markets research data taken from different APIs.
-  • Building and improving AI models that automate data analysis for market research. 
-  • Implementing content creation with Artificial Intelligence Search Engine Optimization.
+[Tableau portfolio](https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes) · [LinkedIn](https://www.linkedin.com/in/ebenezer-olubayode-7a1a8a136/) · [Email me](mailto:Olubayodeeben@gmail.com)
 
+## Project showcase
+
+### PitchPerfectAI | Real-time pitching biomechanics
+
+I built a computer vision prototype that overlays joint landmarks, angles, angular speed, and pitching phase on video. The research explores how immediate feedback could support coaches and athletes studying pitching mechanics and injury risk.
+
+[![PitchPerfectAI prototype showing a pitcher in the stride phase with joint landmarks, angles, and angular speed](assets/pitchperfectai-dashboard.jpg)](https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf)
+
+*Prototype dashboard from my SABR 53 research poster.*
+
+[Full research poster (PDF)](https://sabr.box.com/shared/static/8d242oh31g7e6mhvpazth298co018btv.pdf) · [SABR poster session](https://sabr.org/convention/sabr53-posters) · [Ohio State symposium abstracts and posters](https://ibrc.osu.edu/2025-manuscripts-posters/)
+
+### Curiosity-driven work | What do two-strike swings look like?
+
+I used unsupervised clustering to explore whether hitters with at least 100 two-strike swings naturally group by **mean bat speed** and **mean swing length** in MLB Statcast data. The exploratory analysis used only those two mechanics measures. The group names describe the swing profiles.
+
+![Two-strike swing groups by share of hitters. Contact 19.5%, Balanced 59.2%, Power 21.3%.](assets/two-strike-swing-groups.svg)
+
+*Group shares from my exploratory clustering. In related research, I used Bayesian modeling to examine how bat speed and swing length relate to the probability of fouling off a two-strike pitch.*
+
+[CSAS research abstract, session 16](https://statds.org/events/csas2025/sessions.html) · [SABR presentation slides and audio](https://sabr.org/convention/sabr53-presentations)
+
+### Applied analytics, healthcare & business
+
+| Work | What I built or contributed |
+| --- | --- |
+| **Oklahoma Softball** | Built lineup models, matchup simulations, and pregame and postgame dashboards that coaches used to evaluate lineup options. |
+| **Life Time economic impact research** | Designed interactive Tableau dashboards for endurance events, including the Sea Otter Classic and Chicago Half Marathon. [Explore my Tableau portfolio](https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes) |
+| **ReHboX digital therapeutics** | Co-founded ReHboX and led technical development for AI-powered, personalized exercise-based therapy. [Deep Learning Indaba poster showcase](https://deeplearningindaba.com/2022/indaba/posters/) |
+| **Datavault Nigeria** | Built predictive models for marketing campaign response, worked on recommender systems, and automated parts of market research. |
+| **Assistive computer vision** | Led the development of a wearable assistive-vision prototype during my training at Robotics and Artificial Intelligence Nigeria. |
+
+## Research, teaching & live sports
+
+- **Doctoral research** — Biomechanics at the Center for Health and Human Performance Science, with an interest in human movement, performance assessment, and injury prevention.
+- **Teaching** — Instructor of record for Statistical Applications in Exercise Science. At the University of Oklahoma, I previously taught Beginning Weight Training and Individual Fitness to 229 students across four semesters.
+- **Hawk-Eye Innovations** — Operate KinaTrax markerless motion capture in live professional sports and validate tracking data and event metadata for downstream analysis.
+
+## Media & recognition
+
+- **Texas Monthly** — Featured me discussing my pitching biomechanics poster and cited my study of bat speed and swing length. [Read the feature](https://www.texasmonthly.com/arts-entertainment/baseball-geek-heaven-sabr-irving/)
+- **SABR 53** — Received the 2025 SABR Convention Poster Presentation Award for *Real-Time Biomechanical Feedback for Injury Prevention in Baseball Pitching*. [Read the award announcement](https://sabr.org/latest/sabr-53-jason-a-schwartz-ebenezer-olubayode-win-2025-convention-presentation-awards/)
+- **CSAS MLB Data Challenge** — Graduate finalist at the 2025 symposium held at Yale University. [Conference listing](https://statds.org/events/csas2025/) · [American Statistical Association announcement](https://community.amstat.org/discussion/re-2025-connecticut-sports-analytics-symposium-data-challenge-4)
+- **Selected honors** — SABR Yoseloff Scholarship (2025), MLB Diversity Pipeline Scholar (2024 and 2025), MIT Sloan Sports Analytics Conference Mentorship Program (2024), Rosemary H. Close Scholarship (2024 and 2025), and Rod Herriott Award nominee and research honorarium recipient (2025).
+
+[![Ebenezer Olubayode at the 2025 SABR convention](https://sabrweb.b-cdn.net/wp-content/uploads/2025/06/SABR53-Ebenezer-Olubayode-Scott-Bush-705x558.jpg)](https://sabr.org/latest/sabr-53-jason-a-schwartz-ebenezer-olubayode-win-2025-convention-presentation-awards/)
+
+*Photo via SABR’s convention award announcement.*
+
+## Methods & tools
+
+**Modeling** — Bayesian analysis, predictive modeling, unsupervised learning, time-series analysis, and recommender systems  
+**Applied AI** — Computer vision, pose estimation, deep learning, and natural language processing  
+**Development & visualization** — Python, Django, and Tableau

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
+  <title id="title">Two-strike swing profiles</title>
+  <desc id="desc">Share of hitters in three groups based on mean bat speed and swing length. Contact 19.5%, Balanced 59.2%, Power 21.3%.</desc>
+  <rect x="1" y="1" width="758" height="268" rx="18" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g font-family="system-ui, sans-serif" fill="#18283e">
+    <text x="30" y="46" font-size="27" font-weight="700">Two-strike swing profiles</text>
+    <text x="30" y="77" font-size="17" fill="#435569">Share of hitters by cluster · MLB Statcast bat tracking</text>
+    <g font-size="20" font-weight="600">
+      <text x="30" y="129">Contact</text>
+      <text x="30" y="181">Balanced</text>
+      <text x="30" y="233">Power</text>
+      <text x="730" y="129" text-anchor="end">19.5%</text>
+      <text x="730" y="181" text-anchor="end">59.2%</text>
+      <text x="730" y="233" text-anchor="end">21.3%</text>
+    </g>
+  </g>
+  <g fill="#e4eaf0">
+    <rect x="162" y="108" width="485" height="26" rx="6"/>
+    <rect x="162" y="160" width="485" height="26" rx="6"/>
+    <rect x="162" y="212" width="485" height="26" rx="6"/>
+  </g>
+  <rect x="162" y="108" width="94.575" height="26" rx="6" fill="#347650"/>
+  <rect x="162" y="160" width="287.12" height="26" rx="6" fill="#2266a3"/>
+  <rect x="162" y="212" width="103.305" height="26" rx="6" fill="#b85c20"/>
+</svg>
