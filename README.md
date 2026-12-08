@@ -132,7 +132,7 @@ I enjoy reading about how data shapes decisions in sport, from a pitcher’s mec
 
 - *Baseball Sports Medicine*, edited by Christopher S. Ahmad and Anthony A. Romeo. I’m looking forward to connecting its clinical perspective on baseball injuries with my research in biomechanics and injury prevention.
 
-**From my 2023 reading list**
+**My recent reading list**
 
 - *Sport Analytics: A Data-Driven Approach to Sport Business and Management*, edited by Gil Fried and Ceyda Mumcu. It helped me see how performance data can inform decisions and inspired my work on baseball pitching.
 - *Principles and Practice of Sport Management* by Lisa Pike Masteralexis and Mary A. Hums. Its coverage of ethics, law, marketing, and finance made me think about how culture, fashion, and entertainment can introduce sports to new audiences.
