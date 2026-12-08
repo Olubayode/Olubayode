@@ -116,3 +116,19 @@ As one of four 2025 SABR Yoseloff Scholars, I attended the SABR Analytics Confer
 - **Applications and platforms** — Anaconda, Adobe applications, AWS, .NET Framework, and Windows.
 - **Cross-sector applications** — Sports performance, biomechanics, digital health, healthcare analytics, customer behavior, marketing, and business reporting.
 - **Professional skills** — Communication, organization, report writing, critical thinking, decision-making, problem-solving, and time management.
+
+## What I’m reading
+
+I enjoy reading about how data shapes decisions in sport, from a pitcher’s mechanics to the economics of a major event.
+
+**Just picked up**
+
+- *Baseball Sports Medicine*, edited by Christopher S. Ahmad and Anthony A. Romeo. I’m looking forward to connecting its clinical perspective on baseball injuries with my research in biomechanics and injury prevention.
+
+**From my 2023 reading list**
+
+- *Sport Analytics: A Data-Driven Approach to Sport Business and Management*, edited by Gil Fried and Ceyda Mumcu. It helped me see how performance data can inform decisions and inspired my work on baseball pitching.
+- *Principles and Practice of Sport Management* by Lisa Pike Masteralexis and Mary A. Hums. Its coverage of ethics, law, marketing, and finance made me think about how culture, fashion, and entertainment can introduce sports to new audiences.
+- *A Short Course in Sports Economics* by Brad R. Humphreys. It helped me understand how teams and events generate revenue and how their economic effects extend into host communities.
+
+I’m always interested in book recommendations on sports analytics, biomechanics, and sports business. [Email me](mailto:Olubayodeeben@gmail.com) if you have one to share.
