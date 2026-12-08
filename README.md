@@ -78,8 +78,8 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 ## Research, teaching & live sports
 
 - **Doctoral research** — Biomechanics at Texas State University’s Center for Health and Human Performance Science, with an interest in human movement, performance assessment, and injury prevention.
-- **Teaching** — Instructor of record for Statistical Applications in Exercise Science. At the University of Oklahoma, I previously taught Beginning Weight Training and Individual Fitness to 229 students across four semesters.
-- **KinaTraX System Operator, Hawk-Eye Innovations (February 2026–present)** — Support live player tracking in professional baseball and basketball. In baseball, I operate KinaTraX to capture 3D pitching and hitting mechanics, monitor camera feeds and system status, troubleshoot issues during games, and verify player labels, event timing, and session metadata. I complete postgame quality checks and reporting so the data can be used for performance analysis and biomechanics research.
+- **Teaching** — Instructor of record for Statistical Applications in Exercise Science @ Texas State University. At the University of Oklahoma, I previously taught Beginning Weight Training and Individual Fitness to 229 students across four semesters.
+- **KinaTraX System Operator, Hawk-Eye Innovations** — Support live player tracking in professional baseball and basketball. In baseball, I operate KinaTraX to capture 3D pitching and hitting mechanics, monitor camera feeds and system status, troubleshoot issues during games, and verify player labels, event timing, and session metadata. I complete postgame quality checks and reporting so the data can be used for performance analysis and biomechanics research.
 
 ## Media & recognition
 
