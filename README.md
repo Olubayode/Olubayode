@@ -6,7 +6,7 @@ I’m a PhD student at **Texas State University**, where I research human moveme
 
 I grew up in Nigeria, where I rarely encountered baseball. I discovered the game through statistics and became curious about the patterns hidden in a swing or a pitcher’s delivery. After earning my B.S. in Physiology at the University of Ibadan, I moved to the U.S. to pursue an M.S. in Sports Data Analytics at the University of Oklahoma. That path still shapes the questions I ask about how athletes move, perform, and stay healthy.
 
-Today I use biomechanics, sabermetrics, and applied AI to study athletic performance and injury prevention. I also build machine learning models and data tools for digital health, healthcare, marketing, and business.
+Today I use biomechanics, sabermetrics, and applied AI to study athletic performance and injury prevention. I also build machine learning models and data tools for digital health, healthcare, marketing, and business. At **Hawk-Eye Innovations**, I operate live player-tracking systems and use **KinaTraX markerless motion capture** to collect 3D movement data for pitching and hitting analysis.
 
 [Tableau portfolio](https://public.tableau.com/app/profile/ebenezer.olubayode/vizzes) · [LinkedIn](https://www.linkedin.com/in/ebenezer-olubayode-7a1a8a136/) · [Email me](mailto:Olubayodeeben@gmail.com)
 
@@ -79,7 +79,7 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 
 - **Doctoral research** — Biomechanics at Texas State University’s Center for Health and Human Performance Science, with an interest in human movement, performance assessment, and injury prevention.
 - **Teaching** — Instructor of record for Statistical Applications in Exercise Science. At the University of Oklahoma, I previously taught Beginning Weight Training and Individual Fitness to 229 students across four semesters.
-- **Hawk-Eye Innovations** — Operate KinaTrax markerless motion capture in live professional sports and validate tracking data and event metadata for downstream analysis.
+- **KinaTraX System Operator, Hawk-Eye Innovations (February 2026–present)** — Support live player tracking in professional baseball and basketball. In baseball, I operate KinaTraX to capture 3D pitching and hitting mechanics, monitor camera feeds and system status, troubleshoot issues during games, and verify player labels, event timing, and session metadata. I complete postgame quality checks and reporting so the data can be used for performance analysis and biomechanics research.
 
 ## Media & recognition
 
@@ -94,6 +94,10 @@ I designed Tableau dashboards for a University of Oklahoma study funded by Life 
 </p>
 
 *Left photo via SABR’s convention award announcement. Right photo via SABR’s Friday convention album.*
+
+### SABR Analytics Conference & MLB spring training
+
+As one of four 2025 SABR Yoseloff Scholars, I attended the SABR Analytics Conference in Phoenix, Arizona. During the trip, I visited spring training facilities and met MLB professionals from the Texas Rangers, Los Angeles Angels, Cincinnati Reds, Athletics, and Chicago Cubs. I’m grateful to Scott Bush and Scott Carter at SABR and to Tyrone Brooks at MLB for helping me build relationships in baseball.
 
 ### Additional honors & professional recognition
 
